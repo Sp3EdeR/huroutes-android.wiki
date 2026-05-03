@@ -1,5 +1,3 @@
-**Hatályos**: 2026.05.03.
-
 Az **Autós Appok** Android alkalmazás (a továbbiakban: Alkalmazás) tiszteletben tartja a felhasználók személyes adatainak védelmét.
 
 # 1. Adatkezelő
